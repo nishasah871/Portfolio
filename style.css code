@@ -1,0 +1,350 @@
+/* =====================
+   GENERAL
+===================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f7f9fc;
+    color:#333;
+    line-height:1.7;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+
+nav{
+    position:sticky;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:white;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    z-index:100;
+}
+
+.logo{
+    color:#2563eb;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#444;
+    padding:8px 12px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    background:#eaf2ff;
+    color:#2563eb;
+}
+
+/* =====================
+   HERO
+===================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    background:linear-gradient(to right,#eef5ff,#ffffff);
+    border-radius:0 0 30px 30px;
+}
+
+.left{
+    width:55%;
+}
+
+.left h3{
+    color:#2563eb;
+    font-size:22px;
+}
+
+.left h1{
+    font-size:52px;
+    margin:10px 0;
+}
+
+.left h2{
+    color:#666;
+    font-weight:500;
+}
+
+.left p{
+    margin:20px 0;
+    max-width:500px;
+}
+
+.right{
+    width:40%;
+    text-align:center;
+}
+
+.right img{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid white;
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+/* =====================
+   BUTTONS
+===================== */
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn,
+.btn-outline{
+
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:30px;
+    display:inline-block;
+    margin-right:10px;
+    transition:.3s;
+    font-weight:500;
+
+}
+
+.btn{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+.btn:hover{
+
+    background:#1746b7;
+
+}
+
+.btn-outline{
+
+    border:2px solid #2563eb;
+    color:#2563eb;
+
+}
+
+.btn-outline:hover{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+/* =====================
+   SECTIONS
+===================== */
+
+section{
+    padding:60px 8%;
+}
+
+.heading{
+    text-align:center;
+    color:#2563eb;
+    font-size:32px;
+    margin-bottom:25px;
+}
+
+.heading::after{
+    content:"";
+    display:block;
+    width:60px;
+    height:4px;
+    background:#2563eb;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+/* =====================
+   CARD
+===================== */
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* =====================
+   SKILLS
+===================== */
+
+.skill-box{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+
+}
+
+.skill{
+
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    transition:.3s;
+    font-weight:600;
+
+}
+
+.skill:hover{
+
+    background:#2563eb;
+    color:white;
+    transform:translateY(-5px);
+
+}
+
+/* =====================
+   JOURNEY
+===================== */
+
+.card ul{
+
+    padding-left:20px;
+
+}
+
+.card li{
+
+    margin:12px 0;
+
+}
+
+/* =====================
+   CONTACT
+===================== */
+
+#contact p{
+
+    margin:10px 0;
+
+}
+
+/* =====================
+   FOOTER
+===================== */
+
+footer{
+
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+
+/* =====================
+   MOBILE
+===================== */
+
+@media(max-width:768px){
+
+.hero{
+
+    flex-direction:column-reverse;
+    text-align:center;
+
+}
+
+.left,
+.right{
+
+    width:100%;
+
+}
+
+.right img{
+
+    width:220px;
+    height:220px;
+    margin-bottom:30px;
+
+}
+
+.left h1{
+
+    font-size:38px;
+
+}
+
+nav{
+
+    flex-direction:column;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+
+}
+
+nav ul li{
+
+    margin:8px;
+
+}
+
+.buttons{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.btn,
+.btn-outline{
+
+    width:180px;
+    margin:8px 0;
+
+}
+}
+.active{
+    colour:#2563eb !important;
+    font-weight:600;
+}
